@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yongsinh| Modern Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <div class="loading-text">LOADING PORTFOLIO</div>
+    </div>
+    
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon"></i>
+    </button>
+    
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Sinh<span>.</span></a>
+            
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- MODERN HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>N.Yongsinh</h1>
+                <div class="typing-container">
+                    <span class="typed-text" id="typed-text"></span>
+                </div>
+                <p>I create beautiful, functional digital experiences with clean code and modern design principles. Passionate about solving complex problems through innovative technology solutions.</p>
+                
+                <div class="hero-btns">
+                    <a href="#resume" class="btn btn-glow">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span><span>+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span><span>+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span><span>%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <img src="img/Gemini_Generated_Image_kufroakufroakufr.png" alt="Alex Morgan - Professional Developer">
+                </div>
+                
+                <!-- Floating tech badges with skill images -->
+                <div class="tech-badge tech-badge-1">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                </div>
+                <div class="tech-badge tech-badge-2">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                </div>
+                <div class="tech-badge tech-badge-3">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Get to know more about my background, skills, and passion</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="img/Gemini_Generated_Image_kufroakufroakufr.png" alt="Alex Morgan">
+                </div>
+                
+                <div class="about-text">
+                    <h3>Hello! I'm Alex, a passionate developer</h3>
+                    <p>With over 5 years of experience in web development, I specialize in creating modern, responsive websites and applications that deliver exceptional user experiences.</p>
+                    <p>My journey began with a Computer Science degree, and since then I've worked with startups and established companies to bring their digital visions to life.</p>
+                    <p>I believe in clean, efficient code and thoughtful design that puts the user first. When I'm not coding, you can find me hiking, reading tech blogs, or experimenting with new frameworks.</p>
+                    
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Frontend Development</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-width="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>UI/UX Design</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-width="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Backend Development</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Resume</h2>
+                <p>Explore my professional journey and capabilities</p>
+            </div>
+            
+            <div class="resume-tabs" id="resumeTabs">
+                <button class="tab-btn active" data-tab="experience">Experience</button>
+                <button class="tab-btn" data-tab="education">Education</button>
+                <button class="tab-btn" data-tab="skills">Skills</button>
+                <button class="tab-btn" data-tab="projects">Projects</button>
+            </div>
+            
+            <div class="tab-content active" id="experience">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020 - Present</div>
+                        <h3>Senior Full Stack Developer</h3>
+                        <h4>TechVision Inc.</h4>
+                        <p>Lead development of multiple web applications using React, Node.js, and MongoDB. Implemented CI/CD pipelines and improved application performance by 40%.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h3>Frontend Developer</h3>
+                        <h4>Digital Solutions LLC</h4>
+                        <p>Developed responsive websites and web applications for clients across various industries. Collaborated with designers to implement pixel-perfect UI components.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2016 - 2018</div>
+                        <h3>Junior Web Developer</h3>
+                        <h4>WebCraft Studios</h4>
+                        <p>Assisted in building and maintaining client websites using HTML, CSS, JavaScript, and WordPress. Gained experience in cross-browser compatibility and responsive design.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="education">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2012 - 2016</div>
+                        <h3>Bachelor of Science in Computer Science</h3>
+                        <h4>University of Technology</h4>
+                        <p>Graduated with honors. Focused on software engineering, web technologies, and human-computer interaction. Completed senior project on responsive web design frameworks.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2015</div>
+                        <h3>Full Stack Web Development Certification</h3>
+                        <h4>Coding Academy</h4>
+                        <p>Intensive 6-month program covering modern web development technologies including JavaScript, React, Node.js, and database design.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="skills">
+                <div class="skills-visual" id="skillsVisual">
+                    <!-- Professional skill logos -->
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-logo">
+                        <span class="skill-name">HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-logo">
+                        <span class="skill-name">CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-logo">
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="skill-logo">
+                        <span class="skill-name">React.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="skill-logo">
+                        <span class="skill-name">Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-logo">
+                        <span class="skill-name">Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-logo">
+                        <span class="skill-name">Git</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="skill-logo">
+                        <span class="skill-name">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="projects">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <h3>E-commerce Platform Redesign</h3>
+                        <p>Led redesign of a major e-commerce platform, improving conversion rates by 25% through enhanced UX and performance optimization.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2021</div>
+                        <h3>Healthcare Management System</h3>
+                        <p>Developed a full-stack application for healthcare providers to manage patient records and appointments with real-time updates.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <h3>Travel Planning App</h3>
+                        <p>Created a mobile-first travel planning application with integrated maps, itinerary builder, and social sharing features.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn" id="downloadResume">Download Resume (PDF)</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimonials</h2>
+                <p>What clients and colleagues say about my work</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testimonial-slide">
+                            <div class="client-img">
+                                <img src="img/jack-ma-1.jpeg" alt="Jack ma">
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Sinh delivered an outstanding website for our company. His attention to detail and technical expertise exceeded our expectations. The site has significantly improved our online presence."</p>
+                            <div class="client-info">
+                                <h4>Jack ma</h4>
+                                <div class="client-position">Founder, Alibaba</div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-slide">
+                            <div class="client-img">
+                                <img src="img/Current-Mark-Zuckerberg-Net-Worth-2024.jpg" alt="Mark">
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Working with Sinh was a pleasure. He transformed our complex requirements into a clean, user-friendly application. His code is well-structured and thoroughly documented."</p>
+                            <div class="client-info">
+                                <h4>Mark Zuckerberg</h4>
+                                <div class="client-position">CEO, Meta</div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-slide">
+                            <div class="client-img">
+                                <img src="img/R.jpg" alt="Elon musk">
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Sinh's design sensibility combined with his technical skills created a website that perfectly represents our brand. He was responsive, professional, and delivered ahead of schedule."</p>
+                            <div class="client-info">
+                                <h4>Elon musk</h4>
+                                <div class="client-position">Founder, SpaceX Tesla</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-nav" id="sliderNav">
+                    <div class="slider-dot active" data-slide="0"></div>
+                    <div class="slider-dot" data-slide="1"></div>
+                    <div class="slider-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+                <p>Let's discuss your next project or opportunity</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select class="form-control" id="subject" required>
+                                <option value="" disabled selected>Select Subject</option>
+                                <option value="project">Project Inquiry</option>
+                                <option value="job">Job Opportunity</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea class="form-control" id="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" id="submitBtn">Send Message</button>
+                        <div id="formMessage" style="margin-top: 1rem;"></div>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+1234567890">+855 93-898-971</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:hello@alexmorgan.com">rayzersing@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Cambodia, Phnom Penh</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="#home" class="logo">Sinh<span>.</span></a>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#resume">Resume</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+            </div>
+            
+            <div class="copyright">
+                &copy; <span id="currentYear"></span> Alex Morgan. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+ 
+</body>
+</html>
